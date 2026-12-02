@@ -1,6 +1,6 @@
 # Mira sensor configs for Arducam USB camera shields
 
-Camera configuration files (`.cfg`) and ISP tuning files (`.yaml`) for ams OSRAM Mira image sensors
+Camera configuration files (`.cfg`) and ISP tuning files (`.yaml`) for indie Semiconductor Mira image sensors
 on Arducam USB camera shields. They're used by the Arducam Camera GUI (AI-ISP edition), and the
 `.cfg` files also work with Arducam's own USB camera tools.
 
